@@ -1,4 +1,4 @@
-```
+```java
 # Assign
 var stringVariable = "Hello!"
 var integerVariable = 1
